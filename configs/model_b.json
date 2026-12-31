@@ -1,0 +1,13 @@
+{
+  "name": "model_b",
+  "kind": "looped",
+  "vocab_size": 40,
+  "d_model": 160,
+  "n_layer": 3,
+  "n_head": 5,
+  "ff_dim": 432,
+  "max_seq_len": 8192,
+  "n_loop": 3,
+  "dropout": 0.0,
+  "max_params": 1000000
+}

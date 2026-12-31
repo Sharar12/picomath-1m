@@ -1,0 +1,5 @@
+# Core training needs only Python stdlib + torch (already installed, CUDA build).
+# Baselines additionally need (optional, installed into .venv with cache inside project):
+# transformers>=4.44
+# huggingface_hub>=0.24
+torch

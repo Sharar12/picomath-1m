@@ -1,0 +1,18 @@
+{
+  "split": "val",
+  "groups": {
+    "add": {"op": "add", "a_len": [1, 12], "b_len": [1, 12], "n": 1000},
+    "sub": {"op": "sub", "a_len": [1, 12], "b_len": [1, 12], "n": 1000},
+    "mul1": {"op": "mul1", "a_len": [1, 12], "b_len": [1, 1], "n": 1000},
+    "mul2x2": {"op": "mul", "a_len": [2, 2], "b_len": [2, 2], "n": 1000},
+    "mul3x3": {"op": "mul", "a_len": [3, 3], "b_len": [3, 3], "n": 1000},
+    "mul4x4": {"op": "mul", "a_len": [4, 4], "b_len": [4, 4], "n": 1000},
+    "mul5x5": {"op": "mul", "a_len": [5, 5], "b_len": [5, 5], "n": 1000},
+    "mul6x6": {"op": "mul", "a_len": [6, 6], "b_len": [6, 6], "n": 1000},
+    "div": {"op": "div", "a_len": [1, 8], "b_len": [1, 3], "n": 1000},
+    "mixed2": {"op": "mixed", "exact_ops": 2, "num_len": [1, 3], "n": 1000},
+    "mixed3": {"op": "mixed", "exact_ops": 3, "num_len": [1, 3], "n": 1000},
+    "mixed4": {"op": "mixed", "exact_ops": 4, "num_len": [1, 3], "n": 1000},
+    "hard": {"op": "hard", "n": 1000}
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ckpt": "runs\\stage1_add\\best.pt",
+  "ema": false,
+  "split": "val",
+  "params": 994688,
+  "passes": 5,
+  "results": {
+    "add": {
+      "n": 1000,
+      "correct": 999,
+      "accuracy": 0.999,
+      "ci95": [
+        0.9943572970398398,
+        0.9998234581709429
+      ],
+      "line_accuracy": 0.999,
+      "failures": [
+        "25114084+5858888"
+      ]
+    },
+    "_total": {
+      "n": 1000,
+      "accuracy": 0.999
+    }
+  }
+}

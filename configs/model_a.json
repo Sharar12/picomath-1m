@@ -1,0 +1,13 @@
+{
+  "name": "model_a",
+  "kind": "plain",
+  "vocab_size": 40,
+  "d_model": 128,
+  "n_layer": 5,
+  "n_head": 4,
+  "ff_dim": 344,
+  "max_seq_len": 8192,
+  "n_loop": 1,
+  "dropout": 0.0,
+  "max_params": 1000000
+}

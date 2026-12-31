@@ -1,0 +1,35 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Validate stage1 best (100 add)" type="PythonConfigurationType" factoryName="Python">
+    <option name="ENV_FILES" value="" />
+    <option name="INTERPRETER_OPTIONS" value="" />
+    <option name="PARENT_ENVS" value="true" />
+    <envs>
+      <env name="PYTHONUNBUFFERED" value="1" />
+      <env name="PIP_CACHE_DIR" value="$PROJECT_DIR$/.cache/pip" />
+      <env name="HF_HOME" value="$PROJECT_DIR$/.cache/huggingface" />
+      <env name="TORCH_HOME" value="$PROJECT_DIR$/.cache/torch" />
+      <env name="TEMP" value="$PROJECT_DIR$/.tmp" />
+      <env name="TMP" value="$PROJECT_DIR$/.tmp" />
+      <env name="PYTHONPYCACHEPREFIX" value="$PROJECT_DIR$/.cache/pycache" />
+      <env name="CUDA_VISIBLE_DEVICES" value="0" />
+      <env name="OMP_NUM_THREADS" value="15" />
+      <env name="MKL_NUM_THREADS" value="15" />
+      <env name="PYTORCH_CUDA_ALLOC_CONF" value="max_split_size_mb:128" />
+    </envs>
+    <option name="SDK_HOME" value="" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="IS_MODULE_SDK" value="false" />
+    <option name="ADD_CONTENT_ROOTS" value="true" />
+    <option name="ADD_SOURCE_ROOTS" value="true" />
+    <module name="" />
+    <option name="RUN_TOOL" value="" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/evaluate.py" />
+    <option name="PARAMETERS" value="--ckpt runs/stage1_add/best.pt --split val --groups configs/eval_stage1.json" />
+    <option name="SHOW_COMMAND_LINE" value="false" />
+    <option name="EMULATE_TERMINAL" value="false" />
+    <option name="MODULE_MODE" value="false" />
+    <option name="REDIRECT_INPUT" value="false" />
+    <option name="INPUT_FILE" value="" />
+    <method v="2" />
+  </configuration>
+</component>

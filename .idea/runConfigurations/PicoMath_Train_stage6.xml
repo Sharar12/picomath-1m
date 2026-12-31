@@ -1,0 +1,23 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Train stage6 (mixed)" type="PythonConfigurationType" factoryName="Python">
+    <option name="PARENT_ENVS" value="true" />
+    <envs>
+      <env name="PIP_CACHE_DIR" value="$PROJECT_DIR$/.cache/pip" />
+      <env name="HF_HOME" value="$PROJECT_DIR$/.cache/huggingface" />
+      <env name="TORCH_HOME" value="$PROJECT_DIR$/.cache/torch" />
+      <env name="TEMP" value="$PROJECT_DIR$/.tmp" />
+      <env name="TMP" value="$PROJECT_DIR$/.tmp" />
+      <env name="PYTHONPYCACHEPREFIX" value="$PROJECT_DIR$/.cache/pycache" />
+      <env name="CUDA_VISIBLE_DEVICES" value="0" />
+      <env name="OMP_NUM_THREADS" value="15" />
+      <env name="MKL_NUM_THREADS" value="15" />
+      <env name="PYTHONUNBUFFERED" value="1" />
+      <env name="PYTORCH_CUDA_ALLOC_CONF" value="max_split_size_mb:128" />
+    </envs>
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/run_train.py" />
+    <option name="PARAMETERS" value="--stage stage6" />
+    <option name="SHOW_COMMAND_LINE" value="false" />
+    <method v="2" />
+  </configuration>
+</component>

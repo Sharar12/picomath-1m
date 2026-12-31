@@ -1,0 +1,11 @@
+.venv/
+.cache/
+.tmp/
+runs/
+__pycache__/
+*.pyc
+report/eval_*.json
+report/baselines_*.json
+.idea/*
+!.idea/runConfigurations/
+!.idea/runConfigurations/*.xml

@@ -1,0 +1,50 @@
+{
+  "stage1": {
+    "name": "stage1_add", "max_steps": 30000, "pass_mark": 0.995,
+    "mix": {"new": 0.8, "old": 0.0, "drill": 0.2},
+    "new": {"op": "add", "a_len": [1, 12], "b_len": [1, 12]},
+    "old": []
+  },
+  "stage2": {
+    "name": "stage2_sub", "max_steps": 30000, "pass_mark": 0.995,
+    "mix": {"new": 0.6, "old": 0.2, "drill": 0.2},
+    "new": {"op": "sub", "a_len": [1, 12], "b_len": [1, 12]},
+    "old": [{"op": "add", "a_len": [1, 12], "b_len": [1, 12]}]
+  },
+  "stage3": {
+    "name": "stage3_mul1", "max_steps": 30000, "pass_mark": 0.995,
+    "mix": {"new": 0.6, "old": 0.2, "drill": 0.2},
+    "new": {"op": "mul1", "a_len": [1, 12], "b_len": [1, 1]},
+    "old": [{"op": "add", "a_len": [1, 12], "b_len": [1, 12]}, {"op": "sub", "a_len": [1, 12], "b_len": [1, 12]}]
+  },
+  "stage4a": {
+    "name": "stage4a_mul44", "max_steps": 50000, "pass_mark": 0.98,
+    "mix": {"new": 0.6, "old": 0.2, "drill": 0.2},
+    "new": {"op": "mul", "a_len": [1, 4], "b_len": [2, 4]},
+    "old": [{"op": "mul1", "a_len": [1, 12], "b_len": [1, 1]}, {"op": "add", "a_len": [1, 12], "b_len": [1, 12]}]
+  },
+  "stage4b": {
+    "name": "stage4b_mul66", "max_steps": 80000, "pass_mark": 0.95,
+    "mix": {"new": 0.6, "old": 0.2, "drill": 0.2},
+    "new": {"op": "mul", "a_len": [1, 6], "b_len": [2, 6]},
+    "old": [{"op": "mul1", "a_len": [1, 12], "b_len": [1, 1]}, {"op": "sub", "a_len": [1, 12], "b_len": [1, 12]}]
+  },
+  "stage5": {
+    "name": "stage5_div", "max_steps": 80000, "pass_mark": 0.95,
+    "mix": {"new": 0.6, "old": 0.2, "drill": 0.2},
+    "new": {"op": "div", "a_len": [1, 8], "b_len": [1, 3]},
+    "old": [{"op": "mul", "a_len": [1, 6], "b_len": [1, 6]}, {"op": "sub", "a_len": [1, 12], "b_len": [1, 12]}]
+  },
+  "stage6": {
+    "name": "stage6_mixed", "max_steps": 80000, "pass_mark": 0.90,
+    "mix": {"new": 0.6, "old": 0.2, "drill": 0.2},
+    "new": {"op": "mixed", "max_ops": 4, "num_len": [1, 3]},
+    "old": [{"op": "div", "a_len": [1, 8], "b_len": [1, 3]}, {"op": "mul", "a_len": [1, 6], "b_len": [1, 6]}, {"op": "add", "a_len": [1, 12], "b_len": [1, 12]}]
+  },
+  "polish": {
+    "name": "polish", "max_steps": 20000, "pass_mark": 0.0,
+    "mix": {"new": 0.3, "old": 0.2, "drill": 0.2, "hard": 0.3},
+    "new": {"op": "mixed", "max_ops": 4, "num_len": [1, 3]},
+    "old": [{"op": "add", "a_len": [1, 12], "b_len": [1, 12]}, {"op": "sub", "a_len": [1, 12], "b_len": [1, 12]}, {"op": "mul", "a_len": [1, 6], "b_len": [1, 6]}, {"op": "div", "a_len": [1, 8], "b_len": [1, 3]}]
+  }
+}
